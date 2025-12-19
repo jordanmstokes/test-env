@@ -1,0 +1,13 @@
+
+# packages
+/node_modules
+/components/node_modules
+/targets/node_modules
+
+
+# env
+.DS_Store
+*.env
+
+# log
+*.log
