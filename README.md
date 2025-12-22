@@ -1,4 +1,4 @@
-# mets_ascot-demo
+# test-env
 
 ### Target-Effect Package for METIS
 
